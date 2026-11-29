@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fixed Layout</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<div class="max-w-6xl mx-auto bg-white border">
+
+    <!-- Header -->
+    <div class="bg-gray-800 text-white p-5">
+        <h1 class="text-5xl">site title</h1>
+        <p class="text-xl">fixed 1-column #2 layout (basic)</p>
+    </div>
+
+    <!-- Main Layout -->
+    <div class="flex">
+
+        <!-- Left Column -->
+        <div class="w-1/4 p-4">
+
+            <h2 class="text-xl mb-3">leftColumn</h2>
+
+            <ul class="text-red-600 underline space-y-1 mb-5">
+                <li><a href="#">Link Item</a></li>
+                <li><a href="#">Link Item</a></li>
+                <li><a href="#">Link Item</a></li>
+            </ul>
+
+            <p>
+                Sidebar content goes here.
+            </p>
+
+        </div>
+
+        <!-- Center Column -->
+        <div class="w-3/4 p-4">
+
+            <h2 class="text-4xl mb-4">
+                centerColumn
+            </h2>
+
+            <p class="mb-6">
+                Main content goes here. You can add your paragraph here just like the reference layout.
+            </p>
+
+            <h2 class="text-4xl mb-4">
+                Header 2
+            </h2>
+
+            <a href="#" class="text-red-600 underline">
+                Link Item
+            </a>
+
+            <ul class="list-disc ml-8 mt-4 mb-6">
+                <li>List Item</li>
+                <li>List Item</li>
+                <li>
+                    List Item
+                    <ul class="list-disc ml-6">
+                        <li>List Item</li>
+                        <li>List Item</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- Blockquote -->
+            <div class="bg-gray-100 border p-4">
+                <h3 class="text-xl mb-2">
+                    blockquote
+                </h3>
+
+                <p>
+                    Sample blockquote text goes here.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="border-t text-center p-4 text-red-600 underline text-sm">
+        XHTML | CSS | WCAG | The CSS Tinderbox
+    </div>
+
+</div>
+
+</body>
+</html>

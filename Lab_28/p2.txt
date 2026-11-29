@@ -1,0 +1,16 @@
+| Class           | Purpose                           |
+| --------------- | --------------------------------- |
+| `max-w-6xl`     | Maximum page width                |
+| `mx-auto`       | Center layout                     |
+| `border`        | Outer border                      |
+| `flex`          | Three-column layout               |
+| `w-1/5`         | Left & right sidebars (20%)       |
+| `w-3/5`         | Main content (60%)                |
+| `bg-gray-100`   | Header background                 |
+| `bg-yellow-50`  | Left navigation background        |
+| `bg-yellow-100` | Right sidebar & footer background |
+| `p-4`, `p-5`    | Padding                           |
+| `space-y-2`     | Space between navigation links    |
+| `text-justify`  | Justified paragraphs              |
+| `font-bold`     | Bold headings                     |
+| `text-blue-700` | Blue navigation links             |

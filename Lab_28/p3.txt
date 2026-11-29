@@ -1,0 +1,16 @@
+| Class           | Purpose                                   |
+| --------------- | ----------------------------------------- |
+| `max-w-6xl`     | Maximum page width                        |
+| `mx-auto`       | Center the layout                         |
+| `border`        | Outer border                              |
+| `flex`          | Creates content and navigation columns    |
+| `w-3/4`         | Main content width (75%)                  |
+| `w-1/4`         | Navigation width (25%)                    |
+| `gap-6`         | Space between columns                     |
+| `bg-gray-100`   | Header background                         |
+| `bg-yellow-50`  | Navigation background                     |
+| `bg-yellow-100` | Bottom box and footer background          |
+| `p-4`, `p-5`    | Padding                                   |
+| `text-justify`  | Justified paragraphs                      |
+| `space-y-2`     | Vertical spacing between navigation links |
+| `h-fit`         | Sidebar height adjusts to its content     |

@@ -1,0 +1,16 @@
+| Class                      | Purpose                        |
+| -------------------------- | ------------------------------ |
+| `flex`                     | Creates side-by-side layout    |
+| `flex-col`                 | Stacks content vertically      |
+| `w-1/4`                    | Sidebar width (25%)            |
+| `w-3/4`                    | Main section width (75%)       |
+| `gap-1`                    | Small spacing between sections |
+| `bg-cyan-400`              | Header background              |
+| `bg-lime-500`              | Sidebar background             |
+| `bg-yellow-400`            | Main content background        |
+| `bg-gray-500`              | Extra content background       |
+| `bg-orange-400`            | Footer background              |
+| `text-center`              | Centers text                   |
+| `text-white`               | White text                     |
+| `p-3`, `p-4`, `p-16`       | Padding                        |
+| `border-2 border-cyan-400` | Outer border                   |

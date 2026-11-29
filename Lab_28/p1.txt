@@ -1,0 +1,16 @@
+| Class                 | Purpose                                  |
+| --------------------- | ---------------------------------------- |
+| `flex`                | Creates sidebar and content side-by-side |
+| `h-screen`            | Full screen height                       |
+| `w-64`                | Fixed sidebar width                      |
+| `flex-1`              | Main content takes remaining width       |
+| `bg-gray-900`         | Dark sidebar background                  |
+| `bg-gray-100`         | Light page background                    |
+| `text-white`          | White sidebar text                       |
+| `items-center`        | Centers sidebar items horizontally       |
+| `py-12`               | Vertical padding                         |
+| `space-y-8`           | Space between menu items                 |
+| `ml-20`               | Left margin for content                  |
+| `text-6xl`            | Large heading                            |
+| `font-bold`           | Bold text                                |
+| `hover:text-blue-400` | Menu hover effect                        |

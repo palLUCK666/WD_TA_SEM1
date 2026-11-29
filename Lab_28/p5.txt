@@ -1,0 +1,16 @@
+| Class                  | Purpose                         |
+| ---------------------- | ------------------------------- |
+| `max-w-6xl`            | Maximum layout width            |
+| `mx-auto`              | Center the layout               |
+| `border`               | Outer border                    |
+| `flex`                 | Horizontal navigation/top links |
+| `justify-end`          | Right-align top links           |
+| `grid grid-cols-3`     | Three-column card layout        |
+| `grid grid-cols-4`     | Four-column box layout          |
+| `gap-5`                | Space between cards/boxes       |
+| `bg-gray-200`          | Light gray background           |
+| `border-b`, `border-t` | Top and bottom borders          |
+| `underline`            | Underlined links                |
+| `text-red-600`         | Red hyperlinks                  |
+| `p-3`, `p-4`, `p-6`    | Padding                         |
+| `text-center`          | Center footer text              |

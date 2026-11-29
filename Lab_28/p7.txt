@@ -1,0 +1,22 @@
+| Class                         | Purpose                                 |
+| ----------------------------- | --------------------------------------- |
+| `max-w-5xl`                   | Maximum layout width                    |
+| `mx-auto`                     | Center the layout                       |
+| `border`                      | Outer border                            |
+| `flex`                        | Horizontal layout                       |
+| `justify-center`              | Centers middle section                  |
+| `w-3/5`                       | Width of content area                   |
+| `w-2/3`                       | Main content width                      |
+| `w-1/3`                       | Sidebar width                           |
+| `w-1/2`                       | Twin boxes width                        |
+| `bg-blue-500`                 | Header background                       |
+| `bg-blue-700`                 | Footer background                       |
+| `bg-lime-500`                 | Main content background                 |
+| `bg-purple-500`               | Sidebar background                      |
+| `bg-orange-500`               | Twin boxes background                   |
+| `text-white`                  | White text                              |
+| `text-3xl`                    | Large text                              |
+| `font-bold`                   | Bold text                               |
+| `h-48`, `h-36`                | Fixed heights                           |
+| `gap-1`                       | Small gap between sections              |
+| `items-center justify-center` | Center text horizontally and vertically |
