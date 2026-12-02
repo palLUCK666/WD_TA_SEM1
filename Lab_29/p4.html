@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-10">
+
+  <!-- 1. Hidden checkbox stores the open/close state -->
+  <input type="checkbox" id="sidebar-toggle" class="peer hidden">
+
+  <!-- 2. Label acts as the toggle button -->
+  <label for="sidebar-toggle" class="bg-black text-white px-4 py-2 rounded cursor-pointer">
+    Toggle Sidebar
+  </label>
+
+  <!-- 3. Sidebar slides in when the sibling checkbox is checked -->
+  <div class="fixed top-0 left-0 h-full w-60 bg-gray-900 text-white p-6 -translate-x-full transition-transform duration-300 peer-checked:translate-x-0">
+    <h2 class="text-xl font-bold mb-4">Menu</h2>
+    
+    <!-- Clicking this label unchecks the same checkbox, sliding the sidebar back out -->
+    <label for="sidebar-toggle" class="bg-red-500 px-3 py-1 rounded cursor-pointer">
+      Close
+    </label>
+  </div>
+
+</body>
+</html>

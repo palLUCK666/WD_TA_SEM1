@@ -1,0 +1,19 @@
+Tailwind Classes Used
+
+
+| Class                                          | Purpose                    |
+| ---------------------------------------------- | -------------------------- |
+| `transition`                                   | Enables smooth transitions |
+| `duration-300`, `duration-500`, `duration-700` | Transition duration        |
+| `hover:bg-*`                                   | Change background on hover |
+| `hover:scale-110`, `hover:scale-125`           | Scale on hover             |
+| `opacity-0`, `group-hover:opacity-100`         | Fade-in effect             |
+| `group`                                        | Parent hover trigger       |
+| `overflow-hidden`                              | Hide zoom overflow         |
+| `translate-x-*`, `-translate-x-full`           | Slide sidebar              |
+| `transition-transform`                         | Animate transforms         |
+| `animate-pulse`                                | Pulsing effect             |
+| `animate-spin`                                 | Rotating spinner           |
+| `animate-bounce`                               | Bouncing animation         |
+| `shadow-lg`                                    | Glow/shadow effect         |
+| `border-t-transparent`                         | Creates spinner gap        |

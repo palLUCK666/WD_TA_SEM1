@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+.ripple{
+position:relative;
+overflow:hidden;
+}
+
+.ripple:active::after{
+content:"";
+position:absolute;
+width:200px;
+height:200px;
+background:rgba(255,255,255,.5);
+border-radius:50%;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%);
+animation:ripple .6s;
+}
+
+@keyframes ripple{
+from{
+transform:translate(-50%,-50%) scale(0);
+opacity:1;
+}
+to{
+transform:translate(-50%,-50%) scale(2);
+opacity:0;
+}
+}
+</style>
+
+</head>
+
+<body class="flex justify-center items-center h-screen bg-gray-100">
+
+<button class="ripple bg-blue-600 text-white px-6 py-3 rounded-lg">
+Click Me
+</button>
+
+</body>
+</html>
